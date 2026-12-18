@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Md. Abir Hossain — Building software. Securing what it depends on." />
+<img src="./header.svg" width="100%" alt="Md. Abir Hossain — Building software. Securing what it depends on." />
 
 <br/>
 
@@ -12,13 +12,13 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" width="100%" alt="1 Champion · 2 Top 10 · 3 Cisco credentials · 5+ products · 200+ videos" />
+<img src="./stats.svg" width="100%" alt="1 Champion · 2 Top 10 · 3 Cisco credentials · 5+ products · 200+ videos" />
 
 </div>
 
 <br/>
 
-<img src="assets/sec-about.svg" width="100%" alt="01 · about — Who I am" />
+<img src="./sec-about.svg" width="100%" alt="01 · about — Who I am" />
 
 - 🎓 CSE undergraduate at **United International University (UIU)**, Bangladesh
 - 🔐 Focused on **cybersecurity**. Final year project: *Adversarially Robust Detection of Malicious Packages in Software Supply Chains Against LLM-Based Evasion*
@@ -28,30 +28,29 @@
 
 <br/>
 
-<img src="assets/sec-awards.svg" width="100%" alt="02 · recognition — Awards & credentials" />
+<img src="./sec-awards.svg" width="100%" alt="02 · recognition — Awards & credentials" />
 
-<img src="assets/achievements.svg" width="100%" alt="Champion UIU CSE Project Show Spring 2026 (DotConnect), Top 10 Summer 2026 (Pond Guard), Top 10 Fall 2025 (CrimeSafe Map), Hult Prize UIU semi-finalist; Cisco: Junior Cybersecurity Analyst Career Path, Cybersecurity Essentials, Introduction to Cybersecurity" />
-
-<br/>
-
-<img src="assets/sec-work.svg" width="100%" alt="03 · selected work — Things I've built" />
-
-<a href="https://github.com/hossainabir1/ludo-mind-ai"><img src="assets/projects.svg" width="100%" alt="DotConnect, Pond Guard, CrimeSafe Map, Ludo Mind AI" /></a>
+<img src="./achievements.svg" width="100%" alt="Champion UIU CSE Project Show Spring 2026 (DotConnect), Top 10 Summer 2026 (Pond Guard), Top 10 Fall 2025 (CrimeSafe Map), Hult Prize UIU semi-finalist; Cisco: Junior Cybersecurity Analyst Career Path, Cybersecurity Essentials, Introduction to Cybersecurity" />
 
 <br/>
 
-<img src="assets/sec-security.svg" width="100%" alt="04 · security — Learning in public" />
+<img src="./sec-work.svg" width="100%" alt="03 · selected work — Things I've built" />
+
+<a href="https://github.com/hossainabir1/ludo-mind-ai"><img src="./projects.svg" width="100%" alt="DotConnect, Pond Guard, CrimeSafe Map, Ludo Mind AI" /></a>
+
+<br/>
+
+<img src="./sec-security.svg" width="100%" alt="04 · security — Learning in public" />
 
 <div align="center">
 
 <a href="https://github.com/hossainabir1/tryhackme-roadmap-free-vs-premium"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hossainabir1&repo=tryhackme-roadmap-free-vs-premium&bg_color=11162A&title_color=FF6A3D&text_color=ECEFF7&icon_color=7CCBFF&border_color=232A45" /></a>
-<a href="https://github.com/hossainabir1/THM-writeups"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hossainabir1&repo=THM-writeups&bg_color=11162A&title_color=FF6A3D&text_color=ECEFF7&icon_color=7CCBFF&border_color=232A45" /></a>
 
 </div>
 
 <br/>
 
-<img src="assets/sec-stack.svg" width="100%" alt="05 · toolkit — Tech stack" />
+<img src="./sec-stack.svg" width="100%" alt="05 · toolkit — Tech stack" />
 
 <div align="center">
 
@@ -78,11 +77,11 @@
 
 <br/>
 
-<img src="assets/sec-stats.svg" width="100%" alt="06 · activity — On GitHub" />
+<img src="./sec-stats.svg" width="100%" alt="06 · activity — On GitHub" />
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hossainabir1&show_icons=true&include_all_commits=true&count_private=true&bg_color=11162A&title_color=FF6A3D&text_color=ECEFF7&icon_color=7CCBFF&border_color=232A45" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hossainabir1&show_icons=true&bg_color=11162A&title_color=FF6A3D&text_color=ECEFF7&icon_color=7CCBFF&border_color=232A45" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hossainabir1&layout=compact&langs_count=8&bg_color=11162A&title_color=FF6A3D&text_color=ECEFF7&border_color=232A45" />
 
 <img src="https://streak-stats.demolab.com?user=hossainabir1&background=11162A&border=232A45&ring=FF6A3D&fire=FF6A3D&currStreakNum=ECEFF7&sideNums=ECEFF7&currStreakLabel=FF6A3D&sideLabels=7CCBFF&dates=8C94AE&stroke=232A45" />
@@ -95,4 +94,4 @@
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="Let's build something secure. Open to internships and entry-level roles." />
+<img src="./footer.svg" width="100%" alt="Let's build something secure. Open to internships and entry-level roles." />
