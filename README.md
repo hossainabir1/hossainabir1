@@ -4,11 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/abir-hossain-6b1a41301/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://tryhackme.com/p/hossainabir"><img src="https://img.shields.io/badge/TryHackMe-hossainabir-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
-<a href="https://bytecrops.com"><img src="https://img.shields.io/badge/ByteCrops-bytecrops.com-FF6A3D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ByteCrops"></a>
-<a href="https://chahidabd.com"><img src="https://img.shields.io/badge/Chahidabd.com-Live-2EA44F?style=for-the-badge&logo=laravel&logoColor=white" alt="Chahidabd.com"></a>
-<a href="mailto:abirhossanakash91@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<p><a href="https://www.linkedin.com/in/abir-hossain-6b1a41301/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://tryhackme.com/p/hossainabir"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a> <a href="https://bytecrops.com"><img src="https://img.shields.io/badge/ByteCrops-FF6A3D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ByteCrops"></a> <a href="https://chahidabd.com"><img src="https://img.shields.io/badge/Chahidabd.com-2EA44F?style=for-the-badge&logo=laravel&logoColor=white" alt="Chahidabd.com"></a> <a href="mailto:abirhossanakash91@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a></p>
 
 <br/><br/>
 
@@ -86,7 +82,8 @@
 
 <img src="https://streak-stats.demolab.com?user=hossainabir1&background=11162A&border=232A45&ring=FF6A3D&fire=FF6A3D&currStreakNum=ECEFF7&sideNums=ECEFF7&currStreakLabel=FF6A3D&sideLabels=7CCBFF&dates=8C94AE&stroke=232A45" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hossainabir1&bg_color=11162A&color=7CCBFF&line=FF6A3D&point=ECEFF7&area=true&area_color=FF6A3D&hide_border=true" width="100%" />
+
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=hossainabir1&label=Profile%20views&color=FF6A3D&style=flat-square" />
 
