@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132">
+<defs></defs>
+<style>
+.d{font-family:'Bricolage Grotesque','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .b{font-family:'IBM Plex Sans','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .m{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono','Courier New',monospace;}
+.up{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.fade{opacity:0;animation:fade .9s ease forwards;}
+@keyframes fade{to{opacity:1}}
+.blink{animation:blink 2s infinite;}
+@keyframes blink{50%{opacity:.25}}
+.cur{animation:cur 1s steps(1) infinite;}
+@keyframes cur{50%{opacity:0}}
+</style>
+<g class="up" style="animation-delay:0.0s">
+<rect x="0.5" y=".5" width="171.0" height="131" rx="14" fill="#11162A" stroke="#232A45"/>
+<text x="20.0" y="56" class="d" font-size="40" font-weight="800" fill="#FF6A3D">1</text>
+<text x="20.0" y="86" class="b" font-size="13" fill="#8C94AE">Champion, UIU</text>
+<text x="20.0" y="104" class="b" font-size="13" fill="#8C94AE">Project Show</text>
+<rect x="20.0" y="116" height="2.5" rx="1" width="0" fill="#FF6A3D"><animate attributeName="width" to="132" begin="0.50s" dur=".9s" fill="freeze"/></rect>
+</g><g class="up" style="animation-delay:0.15s">
+<rect x="182.5" y=".5" width="171.0" height="131" rx="14" fill="#11162A" stroke="#232A45"/>
+<text x="202.0" y="56" class="d" font-size="40" font-weight="800" fill="#ECEFF7">2</text>
+<text x="202.0" y="86" class="b" font-size="13" fill="#8C94AE">Top 10</text>
+<text x="202.0" y="104" class="b" font-size="13" fill="#8C94AE">finishes</text>
+<rect x="202.0" y="116" height="2.5" rx="1" width="0" fill="#7CCBFF"><animate attributeName="width" to="132" begin="0.65s" dur=".9s" fill="freeze"/></rect>
+</g><g class="up" style="animation-delay:0.3s">
+<rect x="364.5" y=".5" width="171.0" height="131" rx="14" fill="#11162A" stroke="#232A45"/>
+<text x="384.0" y="56" class="d" font-size="40" font-weight="800" fill="#ECEFF7">3</text>
+<text x="384.0" y="86" class="b" font-size="13" fill="#8C94AE">Cisco cyber</text>
+<text x="384.0" y="104" class="b" font-size="13" fill="#8C94AE">credentials</text>
+<rect x="384.0" y="116" height="2.5" rx="1" width="0" fill="#7CCBFF"><animate attributeName="width" to="132" begin="0.80s" dur=".9s" fill="freeze"/></rect>
+</g><g class="up" style="animation-delay:0.44999999999999996s">
+<rect x="546.5" y=".5" width="171.0" height="131" rx="14" fill="#11162A" stroke="#232A45"/>
+<text x="566.0" y="56" class="d" font-size="40" font-weight="800" fill="#ECEFF7">5+</text>
+<text x="566.0" y="86" class="b" font-size="13" fill="#8C94AE">Products shipped</text>
+<text x="566.0" y="104" class="b" font-size="13" fill="#8C94AE">at ByteCrops</text>
+<rect x="566.0" y="116" height="2.5" rx="1" width="0" fill="#7CCBFF"><animate attributeName="width" to="132" begin="0.95s" dur=".9s" fill="freeze"/></rect>
+</g><g class="up" style="animation-delay:0.6s">
+<rect x="728.5" y=".5" width="171.0" height="131" rx="14" fill="#11162A" stroke="#232A45"/>
+<text x="748.0" y="56" class="d" font-size="40" font-weight="800" fill="#ECEFF7">200+</text>
+<text x="748.0" y="86" class="b" font-size="13" fill="#8C94AE">Videos</text>
+<text x="748.0" y="104" class="b" font-size="13" fill="#8C94AE">edited</text>
+<rect x="748.0" y="116" height="2.5" rx="1" width="0" fill="#7CCBFF"><animate attributeName="width" to="132" begin="1.10s" dur=".9s" fill="freeze"/></rect>
+</g>
+</svg>

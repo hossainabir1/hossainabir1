@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#FF6A3D"/><stop offset="1" stop-color="#FFB08A"/></linearGradient>
+<radialGradient id="g1" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#FF6A3D" stop-opacity=".18"/><stop offset="1" stop-color="#FF6A3D" stop-opacity="0"/></radialGradient></defs>
+<style>
+.d{font-family:'Bricolage Grotesque','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .b{font-family:'IBM Plex Sans','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .m{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono','Courier New',monospace;}
+.up{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.fade{opacity:0;animation:fade .9s ease forwards;}
+@keyframes fade{to{opacity:1}}
+.blink{animation:blink 2s infinite;}
+@keyframes blink{50%{opacity:.25}}
+.cur{animation:cur 1s steps(1) infinite;}
+@keyframes cur{50%{opacity:0}}
+</style>
+
+<rect x=".5" y=".5" width="899" height="219" rx="20" fill="#090C17" stroke="#232A45"/>
+<rect x=".5" y=".5" width="899" height="219" rx="20" fill="url(#g1)"/>
+<text x="450" y="52" text-anchor="middle" class="m up" font-size="13" fill="#FF6A3D">07 · contact</text>
+<text x="450" y="112" text-anchor="middle" class="d up" style="animation-delay:0.2s" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#ECEFF7">Let's build something <tspan fill="url(#cg)">secure.</tspan></text>
+<text x="450" y="156" text-anchor="middle" class="b up" style="animation-delay:0.45s" font-size="15" fill="#8C94AE">Open to internships and entry-level roles in cybersecurity and full stack development.</text>
+<g class="up" style="animation-delay:0.7s"><circle cx="370" cy="188" r="4" fill="#5BD49B" class="blink"/><text x="382" y="192" class="m" font-size="12" fill="#5BD49B">available · Dhaka, Bangladesh</text></g>
+
+</svg>

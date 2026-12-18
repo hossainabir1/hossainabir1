@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250">
+<defs><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#FFCF6B"/><stop offset="1" stop-color="#FF8A4C"/></linearGradient></defs>
+<style>
+.d{font-family:'Bricolage Grotesque','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .b{font-family:'IBM Plex Sans','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .m{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono','Courier New',monospace;}
+.up{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.fade{opacity:0;animation:fade .9s ease forwards;}
+@keyframes fade{to{opacity:1}}
+.blink{animation:blink 2s infinite;}
+@keyframes blink{50%{opacity:.25}}
+.cur{animation:cur 1s steps(1) infinite;}
+@keyframes cur{50%{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="535" height="249" rx="16" fill="#11162A" stroke="#232A45" class="fade"/><rect x="551.5" y=".5" width="347" height="249" rx="16" fill="#11162A" stroke="#232A45" class="fade" style="animation-delay:0.2s"/><text x="24" y="34" class="m" font-size="12" fill="#8C94AE">AWARDS</text><g class="up" style="animation-delay:0.3s">
+<rect x="24" y="48" width="92" height="24" rx="12" fill="url(#gold)" stroke="none"/>
+<text x="70.0" y="65" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#1d1203">CHAMPION</text>
+<text x="132" y="65" class="d" font-size="17" font-weight="700" fill="#ECEFF7">DotConnect</text>
+<text x="512" y="65" text-anchor="end" class="b" font-size="13" fill="#8C94AE">UIU CSE Project Show · Spring 2026</text>
+</g><rect x="24" y="48" width="92" height="24" rx="12" fill="none" stroke="#FFCF6B" stroke-width="1.5"><animate attributeName="opacity" values="0;.9;0" dur="2.2s" begin="1.2s" repeatCount="indefinite"/></rect><g class="up" style="animation-delay:0.48s">
+<rect x="24" y="94" width="92" height="24" rx="12" fill="rgba(255,106,61,.12)" stroke="rgba(255,106,61,.4)"/>
+<text x="70.0" y="111" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#FF6A3D">TOP 10</text>
+<text x="132" y="111" class="d" font-size="17" font-weight="700" fill="#ECEFF7">Pond Guard</text>
+<text x="512" y="111" text-anchor="end" class="b" font-size="13" fill="#8C94AE">UIU CSE Project Show · Summer 2026</text>
+</g><g class="up" style="animation-delay:0.6599999999999999s">
+<rect x="24" y="140" width="92" height="24" rx="12" fill="rgba(255,106,61,.12)" stroke="rgba(255,106,61,.4)"/>
+<text x="70.0" y="157" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#FF6A3D">TOP 10</text>
+<text x="132" y="157" class="d" font-size="17" font-weight="700" fill="#ECEFF7">CrimeSafe Map</text>
+<text x="512" y="157" text-anchor="end" class="b" font-size="13" fill="#8C94AE">UIU CSE Project Show · Fall 2025</text>
+</g><g class="up" style="animation-delay:0.8400000000000001s">
+<rect x="24" y="186" width="92" height="24" rx="12" fill="rgba(255,106,61,.12)" stroke="rgba(255,106,61,.4)"/>
+<text x="70.0" y="203" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#FF6A3D">SEMI-FINAL</text>
+<text x="132" y="203" class="d" font-size="17" font-weight="700" fill="#ECEFF7">CrimeSafe Map</text>
+<text x="512" y="203" text-anchor="end" class="b" font-size="13" fill="#8C94AE">Hult Prize UIU</text>
+</g><text x="576" y="34" class="m" font-size="12" fill="#8C94AE">CISCO NETWORKING ACADEMY</text><g class="up" style="animation-delay:0.6s">
+<g transform="translate(590,68)"><path d="M0,-12 L10,-8 L10,0 C10,7 5,11 0,13 C-5,11 -10,7 -10,0 L-10,-8 Z" fill="none" stroke="#7CCBFF" stroke-width="1.8"/><path d="M-4,0 L-1,3 L5,-4" fill="none" stroke="#7CCBFF" stroke-width="1.8" stroke-dasharray="14" stroke-dashoffset="14"><animate attributeName="stroke-dashoffset" to="0" begin="1.10s" dur=".5s" fill="freeze"/></path></g>
+<text x="612" y="73" class="b" font-size="14" font-weight="500" fill="#ECEFF7">Junior Cybersecurity Analyst Career Path</text>
+</g><g class="up" style="animation-delay:0.8s">
+<g transform="translate(590,124)"><path d="M0,-12 L10,-8 L10,0 C10,7 5,11 0,13 C-5,11 -10,7 -10,0 L-10,-8 Z" fill="none" stroke="#7CCBFF" stroke-width="1.8"/><path d="M-4,0 L-1,3 L5,-4" fill="none" stroke="#7CCBFF" stroke-width="1.8" stroke-dasharray="14" stroke-dashoffset="14"><animate attributeName="stroke-dashoffset" to="0" begin="1.30s" dur=".5s" fill="freeze"/></path></g>
+<text x="612" y="129" class="b" font-size="14" font-weight="500" fill="#ECEFF7">Cybersecurity Essentials</text>
+</g><g class="up" style="animation-delay:1.0s">
+<g transform="translate(590,180)"><path d="M0,-12 L10,-8 L10,0 C10,7 5,11 0,13 C-5,11 -10,7 -10,0 L-10,-8 Z" fill="none" stroke="#7CCBFF" stroke-width="1.8"/><path d="M-4,0 L-1,3 L5,-4" fill="none" stroke="#7CCBFF" stroke-width="1.8" stroke-dasharray="14" stroke-dashoffset="14"><animate attributeName="stroke-dashoffset" to="0" begin="1.50s" dur=".5s" fill="freeze"/></path></g>
+<text x="612" y="185" class="b" font-size="14" font-weight="500" fill="#ECEFF7">Introduction to Cybersecurity</text>
+</g>
+</svg>

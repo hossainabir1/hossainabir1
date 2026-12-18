@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96">
+<defs><linearGradient id="sl" x1="0" x2="1"><stop offset="0" stop-color="#FF6A3D"/><stop offset=".5" stop-color="#7CCBFF"/><stop offset="1" stop-color="#7CCBFF" stop-opacity="0"/></linearGradient></defs>
+<style>
+.d{font-family:'Bricolage Grotesque','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .b{font-family:'IBM Plex Sans','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;} .m{font-family:'JetBrains Mono',Consolas,'DejaVu Sans Mono','Courier New',monospace;}
+.up{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.fade{opacity:0;animation:fade .9s ease forwards;}
+@keyframes fade{to{opacity:1}}
+.blink{animation:blink 2s infinite;}
+@keyframes blink{50%{opacity:.25}}
+.cur{animation:cur 1s steps(1) infinite;}
+@keyframes cur{50%{opacity:0}}
+</style>
+
+<text x="2" y="22" class="m up" font-size="13" fill="#FF6A3D">06 · activity</text>
+<text x="0" y="66" class="d up" style="animation-delay:0.15s" font-size="38" font-weight="700" letter-spacing="-.8" fill="#ECEFF7">On GitHub</text>
+<text x="898" y="62" text-anchor="end" class="b fade" style="animation-delay:0.5s" font-size="14" fill="#8C94AE">Live stats</text>
+<line x1="0" y1="88" x2="900" y2="88" stroke="#232A45"/>
+<line x1="0" y1="88" x2="900" y2="88" stroke="url(#sl)" stroke-width="2" stroke-dasharray="900" stroke-dashoffset="900"><animate attributeName="stroke-dashoffset" to="0" begin=".3s" dur="1.4s" fill="freeze"/></line>
+<circle r="3.5" cy="88" fill="#FF6A3D"><animate attributeName="cx" values="0;900" begin="1.7s" dur="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" begin="1.7s" dur="3.5s" repeatCount="indefinite"/></circle>
+
+</svg>
